@@ -1,6 +1,6 @@
-Developed a full-stack Doctor Appointment System using the MERN stack, enabling patients to book, manage, and cancel appointments through a user-friendly interface.
-Implemented secure JWT-based authentication with role-based access for patients, doctors, and administrators, along with RESTful APIs for appointment and user management.
-Integrated MongoDB for efficient data storage and deployed the application with a responsive React frontend, ensuring seamless API communication and an optimized user experience
+Developed a responsive Doctor Appointment web application using React.js, HTML, CSS, and Tailwind CSS with a clean and user-friendly interface.
+Built reusable React components and implemented React Router for seamless navigation across pages such as Home, Doctors, Appointment, and Contact.
+Designed an interactive and mobile-friendly UI with appointment booking forms, doctor profiles, and responsive layouts to enhance the overall user experience.
 
 
 📍 Technologies Used:
